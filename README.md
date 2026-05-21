@@ -1,1 +1,1 @@
-4.3 Inch Financial data ticker LCD display is under releasing.
+A big LCD display is under releasing.
